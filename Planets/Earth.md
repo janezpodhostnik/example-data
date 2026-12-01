@@ -4,3 +4,5 @@ title: new-file
 scope: tenant
 source: manual
 ---
+## Properties
+It's round
