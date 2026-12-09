@@ -6,3 +6,4 @@ source: manual
 ---
 ## Properties
 It's round
+And mostly blue
