@@ -6,3 +6,5 @@ source: manual
 ---
 ## Properties
 It's round
+
+Its not [[Venus]]
