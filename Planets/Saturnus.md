@@ -3,7 +3,7 @@ name: Saturnus
 type: planet
 alternate_names:
   - Saturn
-solar_system_order: 6
+solar_system_order: "6"
 primary: Sun
 planet_type: gas giant
 sources:
@@ -39,3 +39,5 @@ The Cassini spacecraft studied Saturn and its system from 2004 to 2017. Its Huyg
 
 [^nasa-saturn]: NASA Solar System Exploration: Saturn
 [^britannica-saturn]: Encyclopaedia Britannica: Saturn
+
+## Coolness
