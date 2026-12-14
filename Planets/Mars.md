@@ -8,7 +8,7 @@ sources:
     title: "NASA Solar System Exploration: Mars"
 ---
 
-# Mars
+#  Mars
 
 ## Summary
 Mars is the fourth planet from the Sun. It is a cold, rocky world known for its reddish surface, caused by iron oxide (rust) in its soil.[^nasa-mars]
