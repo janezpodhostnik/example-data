@@ -29,7 +29,7 @@ animal species under different common names.[^macos][^biology]
 
 ## Related animals
 
-The [lion](Lion.md) has its own entry and a different scientific name,
+   The [lion](Lion.md) has its own entry and a different scientific name,
 *Panthera leo*.
 
 # Citations
