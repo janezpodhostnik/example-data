@@ -26,7 +26,7 @@ Lion is the name associated with OS X 10.7.[^macos]
 
 ## Related animals
 
-Despite its name, the [mountain lion](Mountain%20lion.md) is the
+   Despite its name, the [mountain lion](Mountain%20lion.md) is the
 same species as the [puma](Puma.md), not *Panthera leo*.
 
 # Citations
