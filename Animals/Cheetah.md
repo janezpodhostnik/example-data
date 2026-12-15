@@ -34,3 +34,5 @@ are solid.[^biology]
 
 [^biology]: [Animal Diversity Web - Acinonyx jubatus](https://animaldiversity.org/accounts/Acinonyx_jubatus/).
 [^macos]: [Apple - Find out which macOS your Mac is using](https://support.apple.com/en-us/109033).
+
+
